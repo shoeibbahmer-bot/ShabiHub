@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Web Applications — Portals &amp; Internal Tools | Shabihub</title>
+    <meta name="description" content="Portals, dashboards and internal tools with role-based access and real-time data — custom web applications built around how your team actually works.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= TOP BAR ================= -->
+
+<div class="topbar">
+    <div class="container topbar__inner">
+        <div class="topbar__meta">
+            <a href="mailto:contact@shabihub.com"><i class="fa-solid fa-envelope"></i> contact@shabihub.com</a>
+            <a href="tel:+919985500713"><i class="fa-solid fa-phone"></i> +91 99855 00713</a>
+            <a href="#"><i class="fa-solid fa-location-dot"></i> Hyderabad · Bengaluru · Riyadh</a>
+        </div>
+        <div class="topbar__actions">
+            <a class="topbar__inquiry" href="contact.html">Make an Inquiry</a>
+            <span class="topbar__lang"><i class="fa-solid fa-globe"></i> EN</span>
+        </div>
+    </div>
+</div>
+
+<!-- ================= HEADER ================= -->
+
+<header class="site-header">
+    <div class="container site-header__inner">
+
+        <a class="brand" href="index.html">
+            <img src="logo.svg" alt="Shabihub logo">
+        </a>
+
+        <nav class="site-nav" aria-label="Primary">
+            <ul class="nav__list">
+                <li class="nav__item"><a class="nav__link" href="index.html">Home</a></li>
+                <li class="nav__item"><a class="nav__link" href="about.html">About Us</a></li>
+
+                <li class="nav__item nav__item--has-menu">
+                    <a class="nav__link" href="services.html#ai">AI Solutions <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown">
+                        <p class="dropdown__title">Applied AI</p>
+                        <a href="ai-strategy-consulting.html">AI Strategy &amp; Consulting</a>
+                        <a href="generative-ai-copilots.html">Generative AI &amp; Copilots</a>
+                        <a href="machine-learning-forecasting.html">Machine Learning &amp; Forecasting</a>
+                        <a href="computer-vision-ocr.html">Computer Vision &amp; OCR</a>
+                        <a href="chatbots-voice-agents.html">Chatbots &amp; Voice Agents</a>
+                        <a href="ai-process-automation.html">AI Process Automation</a>
+                    </div>
+                </li>
+
+                <li class="nav__item nav__item--has-menu">
+                    <a class="nav__link is-active" href="services.html#web">Web Development <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown">
+                        <p class="dropdown__title">Build</p>
+                        <a href="website-development.html">Website Development</a>
+                        <a class="is-active" href="custom-web-applications.html">Custom Web Applications</a>
+                        <a href="ecommerce-development.html">E-Commerce Development</a>
+                        <p class="dropdown__title">Support</p>
+                        <a href="website-maintenance.html">Website Maintenance</a>
+                        <a href="performance-seo-audits.html">Performance &amp; SEO Audits</a>
+                        <a href="api-integration-work.html">API &amp; Integration Work</a>
+                    </div>
+                </li>
+
+                <li class="nav__item nav__item--has-menu">
+                    <a class="nav__link" href="services.html#app">App Development <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown">
+                        <a href="mobile-app-development.html">Mobile App Development</a>
+                        <a href="flutter-cross-platform-apps.html">Flutter Cross-Platform Apps</a>
+                        <a href="ui-ux-app-design.html">UI/UX &amp; App Design</a>
+                        <a href="app-maintenance-support.html">App Maintenance &amp; Support</a>
+                        <a href="app-migration-rescue.html">App Migration &amp; Rescue</a>
+                        <a href="ai-features-in-app.html">AI Features In-App</a>
+                    </div>
+                </li>
+
+                <li class="nav__item"><a class="nav__link" href="services.html#erp">ERP Solutions</a></li>
+
+                <li class="nav__item nav__item--has-menu">
+                    <a class="nav__link" href="services.html#marketing">Digital Marketing <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown">
+                        <p class="dropdown__title">Performance</p>
+                        <a href="ppc-paid-media.html">PPC &amp; Paid Media</a>
+                        <a href="seo-google-services.html">SEO &amp; Google Services</a>
+                        <p class="dropdown__title">Brand</p>
+                        <a href="social-media-marketing.html">Social Media Marketing</a>
+                        <a href="content-creative.html">Content &amp; Creative</a>
+                        <p class="dropdown__title">Growth</p>
+                        <a href="marketing-automation.html">Marketing Automation</a>
+                        <a href="analytics-attribution.html">Analytics &amp; Attribution</a>
+                    </div>
+                </li>
+
+                <li class="nav__item"><a class="nav__link" href="portfolio.html">Portfolio</a></li>
+            </ul>
+        </nav>
+
+        <div class="site-header__actions">
+            <a class="btn btn--sm" href="contact.html">Contact Us</a>
+            <button class="burger" type="button" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+        </div>
+
+    </div>
+</header>
+
+<div class="nav-backdrop"></div>
+
+<!-- ================= PAGE HERO ================= -->
+
+<section class="page-hero">
+    <div class="container page-hero__inner">
+        <span class="badge badge--dark">Web Development</span>
+        <h1 class="h-xl">Custom Web Applications <span class="grad-text">Built Around Your Workflow</span></h1>
+        <p>
+            Portals, dashboards, internal tools and workflow systems with role-based access,
+            audit logs and real-time data — replacing spreadsheets and disconnected tools.
+        </p>
+        <div class="crumbs">
+            <a href="index.html">Home</a> <i class="fa-solid fa-chevron-right" style="font-size:.6rem"></i>
+            <a href="services.html#web">Services</a> <i class="fa-solid fa-chevron-right" style="font-size:.6rem"></i>
+            <span>Custom Web Applications</span>
+        </div>
+    </div>
+</section>
+
+<!-- ================= OVERVIEW ================= -->
+
+<section class="section">
+    <div class="container split">
+
+        <div class="reveal">
+            <span class="badge">Overview</span>
+            <h2 class="h-lg">Software Built Around Your Workflow, Not The Other Way Around</h2>
+            <p class="lede">
+                Off-the-shelf tools force your process to bend to their defaults. A custom
+                application is built around how your team actually works, with the exceptions
+                your process has already learned to handle.
+            </p>
+
+            <ul class="tick-list">
+                <li><i class="fa-solid fa-circle-check"></i> Role-based access control and audit logging</li>
+                <li><i class="fa-solid fa-circle-check"></i> Real-time data with WebSockets or polling where it matters</li>
+                <li><i class="fa-solid fa-circle-check"></i> React or Vue front end, Laravel or Node back end</li>
+                <li><i class="fa-solid fa-circle-check"></i> PostgreSQL or MySQL with proper migrations and backups</li>
+                <li><i class="fa-solid fa-circle-check"></i> Admin panels for non-technical staff to manage data</li>
+                <li><i class="fa-solid fa-circle-check"></i> API-first architecture so other systems can plug in later</li>
+            </ul>
+
+            <a class="btn" href="contact.html">Scope Your Application <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="reveal">
+            <div class="process" style="grid-template-columns:1fr 1fr">
+                <article class="step"><div class="step__num">01</div><h3>Map the workflow</h3><p>Shadow the current process and its exceptions.</p></article>
+                <article class="step"><div class="step__num">02</div><h3>Design the data model</h3><p>Entities, permissions and relationships.</p></article>
+                <article class="step"><div class="step__num">03</div><h3>Build in sprints</h3><p>Working software demoed every two weeks.</p></article>
+                <article class="step"><div class="step__num">04</div><h3>Test with real users</h3><p>UAT with the people who'll use it daily.</p></article>
+                <article class="step"><div class="step__num">05</div><h3>Deploy</h3><p>Staged rollout with a rollback plan.</p></article>
+                <article class="step"><div class="step__num">06</div><h3>Support</h3><p>Monitoring, bug fixes and a backlog for what's next.</p></article>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= WHY IT HOLDS UP ================= -->
+
+<section class="section section--muted">
+    <div class="container">
+
+        <div class="section-head reveal">
+            <span class="badge">Why It Holds Up</span>
+            <h2 class="h-lg">Built To Be Trusted With Real Operations</h2>
+            <p class="lede">The parts that matter once the tool is actually load-bearing.</p>
+        </div>
+
+        <div class="feature-grid">
+
+            <article class="feature reveal">
+                <div class="feature__icon"><i class="fa-solid fa-user-shield"></i></div>
+                <h3>Role-based access</h3>
+                <p>Every user sees and does exactly what their role allows — nothing more.</p>
+            </article>
+
+            <article class="feature reveal">
+                <div class="feature__icon"><i class="fa-solid fa-bolt"></i></div>
+                <h3>Real-time data</h3>
+                <p>Dashboards and records update live, not on a page refresh.</p>
+            </article>
+
+            <article class="feature reveal">
+                <div class="feature__icon"><i class="fa-solid fa-plug"></i></div>
+                <h3>Built to integrate</h3>
+                <p>API-first so your ERP, CRM or other systems can connect without a rebuild.</p>
+            </article>
+
+            <article class="feature reveal">
+                <div class="feature__icon"><i class="fa-solid fa-key"></i></div>
+                <h3>Owned by you</h3>
+                <p>Source code and infrastructure delivered in your own repositories and accounts.</p>
+            </article>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+
+<section class="section">
+    <div class="container">
+
+        <div class="section-head reveal">
+            <span class="badge">FAQ</span>
+            <h2 class="h-lg">Before You Enquire</h2>
+        </div>
+
+        <div class="faq reveal">
+
+            <div class="faq__item">
+                <button class="faq__q" type="button">
+                    Custom build vs an off-the-shelf tool — when does custom make sense?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq__a">
+                    When your process has grown around workarounds for a SaaS tool that was never
+                    designed for it, or the vendor's roadmap doesn't include what you actually need.
+                </div>
+            </div>
+
+            <div class="faq__item">
+                <button class="faq__q" type="button">
+                    Who maintains it after launch?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq__a">
+                    You, us on a retainer, or a hybrid — your in-house developers paired with our
+                    specialists so capability stays in-house over time.
+                </div>
+            </div>
+
+            <div class="faq__item">
+                <button class="faq__q" type="button">
+                    Can it integrate with our ERP or CRM?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq__a">
+                    Yes — that's usually the point. See <a href="api-integration-work.html">API &amp; Integration Work</a>
+                    for how we connect it to the rest of your stack.
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= CTA ================= -->
+
+<section class="cta">
+    <div class="container cta__inner">
+        <h2>Still Running The Business On Spreadsheets?</h2>
+        <p>Describe the workflow that's outgrown its current tool. We'll tell you what it takes to fix it properly.</p>
+        <div class="cta__btns">
+            <a class="btn btn--light" href="contact.html">Book a Strategy Call</a>
+            <a class="btn btn--ghost-light" href="portfolio.html">See Our Work</a>
+        </div>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+    <div class="container">
+
+        <div class="footer__grid">
+
+            <div class="footer__about">
+                <img class="footer__logo" src="logo-white.svg" alt="Shabihub">
+                <p>
+                    Shabihub is an AI and IT company helping organisations accelerate digital
+                    transformation through applied AI, custom software, ERP, cloud services,
+                    mobile apps and digital marketing.
+                </p>
+                <div class="socials">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h4>Services</h4>
+                <div class="footer__links">
+                    <a href="services.html#ai">AI Solutions</a>
+                    <a href="services.html#web">Web Development</a>
+                    <a href="services.html#app">App Development</a>
+                    <a href="services.html#erp">ERP Solutions</a>
+                    <a href="services.html#marketing">Digital Marketing</a>
+                    <a href="services.html#software">Software Development</a>
+                </div>
+            </div>
+
+            <div>
+                <h4>Company</h4>
+                <div class="footer__links">
+                    <a href="about.html">About Us</a>
+                    <a href="portfolio.html">Portfolio</a>
+                    <a href="blogs.html">Blogs</a>
+                    <a href="services.html#pricing">Pricing</a>
+                    <a href="contact.html">Contact Us</a>
+                    <a href="about.html#team">Our Team</a>
+                </div>
+            </div>
+
+            <div>
+                <h4>Contact</h4>
+                <ul class="footer__contact">
+                    <li><i class="fa-solid fa-envelope"></i> <a href="mailto:contact@shabihub.com">contact@shabihub.com</a></li>
+                    <li><i class="fa-solid fa-phone"></i> <a href="tel:+919985500713">+91 99855 00713</a></li>
+                    <li><i class="fa-solid fa-phone"></i> <a href="tel:+918328175206">+91 83281 75206</a></li>
+                    <li><i class="fa-solid fa-phone"></i> <a href="tel:+919886979796">+91 98869 79796</a></li>
+                    <li><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/919985500713">WhatsApp us</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="offices">
+            <div class="office"><b>Hyderabad</b><span>Hitec City, Madhapur,<br>Telangana, India</span></div>
+            <div class="office"><b>Bengaluru</b><span>Outer Ring Road,<br>Karnataka, India</span></div>
+            <div class="office"><b>Riyadh</b><span>Olaya District,<br>Saudi Arabia</span></div>
+            <div class="office"><b>Jeddah</b><span>Al Andalus District,<br>Saudi Arabia</span></div>
+            <div class="office"><b>Dubai</b><span>Business Bay,<br>United Arab Emirates</span></div>
+        </div>
+
+        <div class="footer__bottom">
+            <p>© <span data-year>2026</span> Shabihub. All rights reserved.</p>
+            <nav>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Sitemap</a>
+            </nav>
+        </div>
+
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

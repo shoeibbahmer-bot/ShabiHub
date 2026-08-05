@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blogs — AI, ERP &amp; Engineering Insights | Shabihub</title>
+    <meta name="description" content="Practical writing from the Shabihub team on applied AI, ERPNext implementations, mobile engineering, cloud architecture and digital growth.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= TOP BAR ================= -->
+
+<div class="topbar">
+    <div class="container topbar__inner">
+        <div class="topbar__meta">
+            <a href="mailto:contact@shabihub.com"><i class="fa-solid fa-envelope"></i> contact@shabihub.com</a>
+            <a href="tel:+919985500713"><i class="fa-solid fa-phone"></i> +91 99855 00713</a>
+            <a href="#"><i class="fa-solid fa-location-dot"></i> Hyderabad · Bengaluru · Riyadh</a>
+        </div>
+        <div class="topbar__actions">
+            <a class="topbar__inquiry" href="contact.html">Make an Inquiry</a>
+            <span class="topbar__lang"><i class="fa-solid fa-globe"></i> EN</span>
+        </div>
+    </div>
+</div>
+
+<!-- ================= HEADER ================= -->
+
+<header class="site-header">
+    <div class="container site-header__inner">
+
+        <a class="brand" href="index.html">
+            <img src="logo.svg" alt="Shabihub logo">
+        </a>
+
+        <nav class="site-nav" aria-label="Primary">
+            <ul class="nav__list">
+                <li class="nav__item"><a class="nav__link" href="index.html">Home</a></li>
+                <li class="nav__item"><a class="nav__link" href="about.html">About Us</a></li>
+
+                <li class="nav__item nav__item--has-menu">
+                    <a class="nav__link" href="services.html#ai">AI Solutions <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown">
+                        <p class="dropdown__title">Applied AI</p>
+                        <a href="ai-strategy-consulting.html">AI Strategy &amp; Consulting</a>
+                        <a href="generative-ai-copilots.html">Generative AI &amp; Copilots</a>
+                        <a href="machine-learning-forecasting.html">Machine Learning &amp; Forecasting</a>
+                        <a href="computer-vision-ocr.html">Computer Vision &amp; OCR</a>
+                        <a href="chatbots-voice-agents.html">Chatbots &amp; Voice Agents</a>
+                        <a href="ai-process-automation.html">AI Process Automation</a>
+                    </div>
+                </li>
+
+                <li class="nav__item nav__item--has-menu">
+                    <a class="nav__link" href="services.html#web">Web Development <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown">
+                        <p class="dropdown__title">Build</p>
+                        <a href="website-development.html">Website Development</a>
+                        <a href="custom-web-applications.html">Custom Web Applications</a>
+                        <a href="ecommerce-development.html">E-Commerce Development</a>
+                        <p class="dropdown__title">Support</p>
+                        <a href="website-maintenance.html">Website Maintenance</a>
+                        <a href="performance-seo-audits.html">Performance &amp; SEO Audits</a>
+                        <a href="api-integration-work.html">API &amp; Integration Work</a>
+                    </div>
+                </li>
+
+                <li class="nav__item nav__item--has-menu">
+                    <a class="nav__link" href="services.html#app">App Development <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown">
+                        <a href="mobile-app-development.html">Mobile App Development</a>
+                        <a href="flutter-cross-platform-apps.html">Flutter Cross-Platform Apps</a>
+                        <a href="ui-ux-app-design.html">UI/UX &amp; App Design</a>
+                        <a href="app-maintenance-support.html">App Maintenance &amp; Support</a>
+                        <a href="app-migration-rescue.html">App Migration &amp; Rescue</a>
+                        <a href="ai-features-in-app.html">AI Features In-App</a>
+                    </div>
+                </li>
+
+                <li class="nav__item"><a class="nav__link" href="services.html#erp">ERP Solutions</a></li>
+
+                <li class="nav__item nav__item--has-menu">
+                    <a class="nav__link" href="services.html#marketing">Digital Marketing <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown">
+                        <p class="dropdown__title">Performance</p>
+                        <a href="ppc-paid-media.html">PPC &amp; Paid Media</a>
+                        <a href="seo-google-services.html">SEO &amp; Google Services</a>
+                        <p class="dropdown__title">Brand</p>
+                        <a href="social-media-marketing.html">Social Media Marketing</a>
+                        <a href="content-creative.html">Content &amp; Creative</a>
+                        <p class="dropdown__title">Growth</p>
+                        <a href="marketing-automation.html">Marketing Automation</a>
+                        <a href="analytics-attribution.html">Analytics &amp; Attribution</a>
+                    </div>
+                </li>
+
+                <li class="nav__item"><a class="nav__link" href="portfolio.html">Portfolio</a></li>
+            </ul>
+        </nav>
+
+        <div class="site-header__actions">
+            <a class="btn btn--sm" href="contact.html">Contact Us</a>
+            <button class="burger" type="button" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+        </div>
+
+    </div>
+</header>
+
+<div class="nav-backdrop"></div>
+
+<!-- ================= PAGE HERO ================= -->
+
+<section class="page-hero">
+    <div class="container page-hero__inner">
+        <span class="badge badge--dark">Insights</span>
+        <h1 class="h-xl">Notes From <span class="grad-text">Actual Projects</span></h1>
+        <p>
+            No trend pieces. What we write here comes out of implementations that either
+            worked or taught us something expensive.
+        </p>
+        <div class="crumbs">
+            <a href="index.html">Home</a> <i class="fa-solid fa-chevron-right" style="font-size:.6rem"></i> <span>Blogs</span>
+        </div>
+    </div>
+</section>
+
+<!-- ================= POSTS ================= -->
+
+<section class="section">
+    <div class="container">
+
+        <div class="section-head reveal">
+            <span class="badge">Latest Articles</span>
+            <h2 class="h-lg">Reading For People Who Have To Ship</h2>
+        </div>
+
+        <div class="blog-grid">
+
+            <article class="post reveal">
+                <div class="post__thumb"><i class="fa-solid fa-brain"></i></div>
+                <div class="post__body">
+                    <div class="post__meta">
+                        <span><i class="fa-regular fa-calendar"></i> 18 Jul 2026</span>
+                        <span><i class="fa-regular fa-clock"></i> 8 min</span>
+                    </div>
+                    <h3>Why Most AI Pilots Never Reach Production</h3>
+                    <p>
+                        The demo works, the board is excited, and then nothing ships. Six
+                        recurring reasons — and what to fix in the scoping phase to avoid them.
+                    </p>
+                    <a class="link-arrow" href="#">Read article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <article class="post reveal">
+                <div class="post__thumb"><i class="fa-solid fa-cubes"></i></div>
+                <div class="post__body">
+                    <div class="post__meta">
+                        <span><i class="fa-regular fa-calendar"></i> 09 Jul 2026</span>
+                        <span><i class="fa-regular fa-clock"></i> 11 min</span>
+                    </div>
+                    <h3>ERPNext vs SAP: An Honest Cost Comparison</h3>
+                    <p>
+                        Licence cost is the easy part. We break down implementation, customisation,
+                        hiring and five-year total ownership for a 200-person manufacturer.
+                    </p>
+                    <a class="link-arrow" href="#">Read article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <article class="post reveal">
+                <div class="post__thumb"><i class="fa-solid fa-magnifying-glass"></i></div>
+                <div class="post__body">
+                    <div class="post__meta">
+                        <span><i class="fa-regular fa-calendar"></i> 02 Jul 2026</span>
+                        <span><i class="fa-regular fa-clock"></i> 9 min</span>
+                    </div>
+                    <h3>RAG Done Properly: Retrieval Beats Bigger Models</h3>
+                    <p>
+                        Chunking strategy, hybrid search, reranking and evaluation. The unglamorous
+                        work that decides whether your assistant is trusted or abandoned.
+                    </p>
+                    <a class="link-arrow" href="#">Read article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <article class="post reveal">
+                <div class="post__thumb"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                <div class="post__body">
+                    <div class="post__meta">
+                        <span><i class="fa-regular fa-calendar"></i> 24 Jun 2026</span>
+                        <span><i class="fa-regular fa-clock"></i> 7 min</span>
+                    </div>
+                    <h3>Flutter in 2026: When It's The Right Call</h3>
+                    <p>
+                        Cross-platform is not always cheaper. Where a single codebase genuinely
+                        wins, and the three cases where we still recommend going native.
+                    </p>
+                    <a class="link-arrow" href="#">Read article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <article class="post reveal">
+                <div class="post__thumb"><i class="fa-solid fa-shield-halved"></i></div>
+                <div class="post__body">
+                    <div class="post__meta">
+                        <span><i class="fa-regular fa-calendar"></i> 15 Jun 2026</span>
+                        <span><i class="fa-regular fa-clock"></i> 10 min</span>
+                    </div>
+                    <h3>Enterprise AI Security: A Practical Checklist</h3>
+                    <p>
+                        Data residency, prompt logging, PII redaction, access control and audit
+                        trails — what your security team will ask, and how to answer it.
+                    </p>
+                    <a class="link-arrow" href="#">Read article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <article class="post reveal">
+                <div class="post__thumb"><i class="fa-solid fa-chart-line"></i></div>
+                <div class="post__body">
+                    <div class="post__meta">
+                        <span><i class="fa-regular fa-calendar"></i> 06 Jun 2026</span>
+                        <span><i class="fa-regular fa-clock"></i> 6 min</span>
+                    </div>
+                    <h3>Forecasting Without a Data Science Team</h3>
+                    <p>
+                        You need less data than you think. A pragmatic path from spreadsheet
+                        history to a demand model that beats manual planning.
+                    </p>
+                    <a class="link-arrow" href="#">Read article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <article class="post reveal">
+                <div class="post__thumb"><i class="fa-solid fa-gauge-high"></i></div>
+                <div class="post__body">
+                    <div class="post__meta">
+                        <span><i class="fa-regular fa-calendar"></i> 28 May 2026</span>
+                        <span><i class="fa-regular fa-clock"></i> 8 min</span>
+                    </div>
+                    <h3>Core Web Vitals and Revenue: The Real Link</h3>
+                    <p>
+                        What actually happened to conversion when we cut load time from 4.2s to
+                        1.1s on eight production storefronts.
+                    </p>
+                    <a class="link-arrow" href="#">Read article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <article class="post reveal">
+                <div class="post__thumb"><i class="fa-solid fa-language"></i></div>
+                <div class="post__body">
+                    <div class="post__meta">
+                        <span><i class="fa-regular fa-calendar"></i> 19 May 2026</span>
+                        <span><i class="fa-regular fa-clock"></i> 7 min</span>
+                    </div>
+                    <h3>Building Arabic-First Interfaces That Don't Feel Translated</h3>
+                    <p>
+                        RTL layout, typography, number formatting and the content decisions that
+                        separate a localised product from a mirrored one.
+                    </p>
+                    <a class="link-arrow" href="#">Read article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <article class="post reveal">
+                <div class="post__thumb"><i class="fa-solid fa-robot"></i></div>
+                <div class="post__body">
+                    <div class="post__meta">
+                        <span><i class="fa-regular fa-calendar"></i> 08 May 2026</span>
+                        <span><i class="fa-regular fa-clock"></i> 9 min</span>
+                    </div>
+                    <h3>Agentic Automation: Where To Draw The Human Line</h3>
+                    <p>
+                        Which decisions to hand to an agent, which to keep supervised, and how to
+                        design the escalation path so trust survives the first mistake.
+                    </p>
+                    <a class="link-arrow" href="#">Read article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= NEWSLETTER ================= -->
+
+<section class="section section--muted">
+    <div class="container">
+
+        <div class="section-head reveal" style="margin-bottom:32px">
+            <span class="badge">Newsletter</span>
+            <h2 class="h-lg">One Useful Email A Month</h2>
+            <p class="lede">
+                What we learned from real implementations. No product pitches, no digest of
+                other people's news. Unsubscribe in one click.
+            </p>
+        </div>
+
+        <form class="form reveal" data-demo-form novalidate style="max-width:560px;margin-inline:auto">
+            <div class="field">
+                <label for="news-email">Work email</label>
+                <input id="news-email" name="email" type="email" placeholder="you@company.com" required>
+            </div>
+            <button class="btn btn--block" type="submit">Subscribe <i class="fa-solid fa-paper-plane"></i></button>
+            <p class="form__note">We send at most once a month.</p>
+            <p class="form__ok"></p>
+        </form>
+
+    </div>
+</section>
+
+<!-- ================= CTA ================= -->
+
+<section class="cta">
+    <div class="container cta__inner">
+        <h2>Have A Question We Haven't Written About?</h2>
+        <p>Ask it directly. If the answer is useful to others, it usually becomes the next article.</p>
+        <div class="cta__btns">
+            <a class="btn btn--light" href="contact.html">Ask Our Team</a>
+            <a class="btn btn--ghost-light" href="services.html">Explore Services</a>
+        </div>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+    <div class="container">
+
+        <div class="footer__grid">
+
+            <div class="footer__about">
+                <img class="footer__logo" src="logo-white.svg" alt="Shabihub">
+                <p>
+                    Shabihub is an AI and IT company helping organisations accelerate digital
+                    transformation through applied AI, custom software, ERP, cloud services,
+                    mobile apps and digital marketing.
+                </p>
+                <div class="socials">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h4>Services</h4>
+                <div class="footer__links">
+                    <a href="services.html#ai">AI Solutions</a>
+                    <a href="services.html#web">Web Development</a>
+                    <a href="services.html#app">App Development</a>
+                    <a href="services.html#erp">ERP Solutions</a>
+                    <a href="services.html#marketing">Digital Marketing</a>
+                    <a href="services.html#software">Software Development</a>
+                </div>
+            </div>
+
+            <div>
+                <h4>Company</h4>
+                <div class="footer__links">
+                    <a href="about.html">About Us</a>
+                    <a href="portfolio.html">Portfolio</a>
+                    <a href="blogs.html">Blogs</a>
+                    <a href="services.html#pricing">Pricing</a>
+                    <a href="contact.html">Contact Us</a>
+                    <a href="about.html#team">Our Team</a>
+                </div>
+            </div>
+
+            <div>
+                <h4>Contact</h4>
+                <ul class="footer__contact">
+                    <li><i class="fa-solid fa-envelope"></i> <a href="mailto:contact@shabihub.com">contact@shabihub.com</a></li>
+                    <li><i class="fa-solid fa-phone"></i> <a href="tel:+919985500713">+91 99855 00713</a></li>
+                    <li><i class="fa-solid fa-phone"></i> <a href="tel:+918328175206">+91 83281 75206</a></li>
+                    <li><i class="fa-solid fa-phone"></i> <a href="tel:+919886979796">+91 98869 79796</a></li>
+                    <li><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/919985500713">WhatsApp us</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="offices">
+            <div class="office"><b>Hyderabad</b><span>Hitec City, Madhapur,<br>Telangana, India</span></div>
+            <div class="office"><b>Bengaluru</b><span>Outer Ring Road,<br>Karnataka, India</span></div>
+            <div class="office"><b>Riyadh</b><span>Olaya District,<br>Saudi Arabia</span></div>
+            <div class="office"><b>Jeddah</b><span>Al Andalus District,<br>Saudi Arabia</span></div>
+            <div class="office"><b>Dubai</b><span>Business Bay,<br>United Arab Emirates</span></div>
+        </div>
+
+        <div class="footer__bottom">
+            <p>© <span data-year>2026</span> Shabihub. All rights reserved.</p>
+            <nav>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Sitemap</a>
+            </nav>
+        </div>
+
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

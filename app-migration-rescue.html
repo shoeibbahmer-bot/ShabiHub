@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Migration &amp; Rescue — Flutter Migration &amp; Codebase Takeover | Shabihub</title>
+    <meta name="description" content="Move a native or hybrid app to Flutter, or take over an abandoned codebase and get it back to shippable.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= TOP BAR ================= -->
+
+<div class="topbar">
+    <div class="container topbar__inner">
+        <div class="topbar__meta">
+            <a href="mailto:contact@shabihub.com"><i class="fa-solid fa-envelope"></i> contact@shabihub.com</a>
+            <a href="tel:+919985500713"><i class="fa-solid fa-phone"></i> +91 99855 00713</a>
+            <a href="#"><i class="fa-solid fa-location-dot"></i> Hyderabad · Bengaluru · Riyadh</a>
+        </div>
+        <div class="topbar__actions">
+            <a class="topbar__inquiry" href="contact.html">Make an Inquiry</a>
+            <span class="topbar__lang"><i class="fa-solid fa-globe"></i> EN</span>
+        </div>
+    </div>
+</div>
+
+<!-- ================= HEADER ================= -->
+
+<header class="site-header">
+    <div class="container site-header__inner">
+
+        <a class="brand" href="index.html">
+            <img src="logo.svg" alt="Shabihub logo">
+        </a>
+
+        <nav class="site-nav" aria-label="Primary">
+            <ul class="nav__list">
+                <li class="nav__item"><a class="nav__link" href="index.html">Home</a></li>
+                <li class="nav__item"><a class="nav__link" href="about.html">About Us</a></li>
+
+                <li class="nav__item nav__item--has-menu">
+                    <a class="nav__link" href="services.html#ai">AI Solutions <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown">
+                        <p class="dropdown__title">Applied AI</p>
+                        <a href="ai-strategy-consulting.html">AI Strategy &amp; Consulting</a>
+                        <a href="generative-ai-copilots.html">Generative AI &amp; Copilots</a>
+                        <a href="machine-learning-forecasting.html">Machine Learning &amp; Forecasting</a>
+                        <a href="computer-vision-ocr.html">Computer Vision &amp; OCR</a>
+                        <a href="chatbots-voice-agents.html">Chatbots &amp; Voice Agents</a>
+                        <a href="ai-process-automation.html">AI Process Automation</a>
+                    </div>
+                </li>
+
+                <li class="nav__item nav__item--has-menu">
+                    <a class="nav__link" href="services.html#web">Web Development <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown">
+                        <p class="dropdown__title">Build</p>
+                        <a href="website-development.html">Website Development</a>
+                        <a href="custom-web-applications.html">Custom Web Applications</a>
+                        <a href="ecommerce-development.html">E-Commerce Development</a>
+                        <p class="dropdown__title">Support</p>
+                        <a href="website-maintenance.html">Website Maintenance</a>
+                        <a href="performance-seo-audits.html">Performance &amp; SEO Audits</a>
+                        <a href="api-integration-work.html">API &amp; Integration Work</a>
+                    </div>
+                </li>
+
+                <li class="nav__item nav__item--has-menu">
+                    <a class="nav__link is-active" href="services.html#app">App Development <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown">
+                        <a href="mobile-app-development.html">Mobile App Development</a>
+                        <a href="flutter-cross-platform-apps.html">Flutter Cross-Platform Apps</a>
+                        <a href="ui-ux-app-design.html">UI/UX &amp; App Design</a>
+                        <a href="app-maintenance-support.html">App Maintenance &amp; Support</a>
+                        <a class="is-active" href="app-migration-rescue.html">App Migration &amp; Rescue</a>
+                        <a href="ai-features-in-app.html">AI Features In-App</a>
+                    </div>
+                </li>
+
+                <li class="nav__item"><a class="nav__link" href="services.html#erp">ERP Solutions</a></li>
+
+                <li class="nav__item nav__item--has-menu">
+                    <a class="nav__link" href="services.html#marketing">Digital Marketing <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown">
+                        <p class="dropdown__title">Performance</p>
+                        <a href="ppc-paid-media.html">PPC &amp; Paid Media</a>
+                        <a href="seo-google-services.html">SEO &amp; Google Services</a>
+                        <p class="dropdown__title">Brand</p>
+                        <a href="social-media-marketing.html">Social Media Marketing</a>
+                        <a href="content-creative.html">Content &amp; Creative</a>
+                        <p class="dropdown__title">Growth</p>
+                        <a href="marketing-automation.html">Marketing Automation</a>
+                        <a href="analytics-attribution.html">Analytics &amp; Attribution</a>
+                    </div>
+                </li>
+
+                <li class="nav__item"><a class="nav__link" href="portfolio.html">Portfolio</a></li>
+            </ul>
+        </nav>
+
+        <div class="site-header__actions">
+            <a class="btn btn--sm" href="contact.html">Contact Us</a>
+            <button class="burger" type="button" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+        </div>
+
+    </div>
+</header>
+
+<div class="nav-backdrop"></div>
+
+<!-- ================= PAGE HERO ================= -->
+
+<section class="page-hero">
+    <div class="container page-hero__inner">
+        <span class="badge badge--dark">App Development</span>
+        <h1 class="h-xl">Take Over An Abandoned Codebase, <span class="grad-text">Or Move It To Flutter</span></h1>
+        <p>
+            Move a native or hybrid app to Flutter, or take over an abandoned codebase and get
+            it back to shippable.
+        </p>
+        <div class="crumbs">
+            <a href="index.html">Home</a> <i class="fa-solid fa-chevron-right" style="font-size:.6rem"></i>
+            <a href="services.html#app">Services</a> <i class="fa-solid fa-chevron-right" style="font-size:.6rem"></i>
+            <span>App Migration &amp; Rescue</span>
+        </div>
+    </div>
+</section>
+
+<!-- ================= OVERVIEW ================= -->
+
+<section class="section">
+    <div class="container split">
+
+        <div class="reveal">
+            <span class="badge">Overview</span>
+            <h2 class="h-lg">We Start With An Honest Audit, Not A Guess</h2>
+            <p class="lede">
+                Taking over someone else's codebase blind is how migrations blow their budget.
+                We audit first, so both sides know exactly what state it's really in before
+                agreeing a plan.
+            </p>
+
+            <ul class="tick-list">
+                <li><i class="fa-solid fa-circle-check"></i> A paid code and architecture audit before any commitment</li>
+                <li><i class="fa-solid fa-circle-check"></i> Native-to-Flutter or hybrid-to-Flutter migration paths</li>
+                <li><i class="fa-solid fa-circle-check"></i> Dependency and SDK debt inventoried and prioritised</li>
+                <li><i class="fa-solid fa-circle-check"></i> A phased migration plan — not a risky big-bang rewrite</li>
+                <li><i class="fa-solid fa-circle-check"></i> Data migration handled without disrupting live users</li>
+                <li><i class="fa-solid fa-circle-check"></i> A shippable state restored before new features are added</li>
+            </ul>
+
+            <a class="btn" href="contact.html">Request An Audit <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="reveal">
+            <div class="process" style="grid-template-columns:1fr 1fr">
+                <article class="step"><div class="step__num">01</div><h3>Audit</h3><p>Code, architecture and dependency review.</p></article>
+                <article class="step"><div class="step__num">02</div><h3>Report</h3><p>Findings and a costed rescue or migration plan.</p></article>
+                <article class="step"><div class="step__num">03</div><h3>Stabilise</h3><p>Get the existing app back to a shippable state.</p></article>
+                <article class="step"><div class="step__num">04</div><h3>Migrate</h3><p>Phased move to Flutter where agreed.</p></article>
+                <article class="step"><div class="step__num">05</div><h3>Validate</h3><p>Feature parity testing against the original app.</p></article>
+                <article class="step"><div class="step__num">06</div><h3>Handover</h3><p>Documentation and a maintenance plan going forward.</p></article>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= WHY IT HOLDS UP ================= -->
+
+<section class="section section--muted">
+    <div class="container">
+
+        <div class="section-head reveal">
+            <span class="badge">Why It Holds Up</span>
+            <h2 class="h-lg">Built To Not Repeat The Last Team's Mistakes</h2>
+            <p class="lede">The parts that matter when you don't fully trust the codebase you're inheriting.</p>
+        </div>
+
+        <div class="feature-grid">
+
+            <article class="feature reveal">
+                <div class="feature__icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                <h3>Audit first</h3>
+                <p>No commitment until both sides know the real state of the code.</p>
+            </article>
+
+            <article class="feature reveal">
+                <div class="feature__icon"><i class="fa-solid fa-layer-group"></i></div>
+                <h3>Phased, not big-bang</h3>
+                <p>Migration happens in stages, so the app stays shippable throughout.</p>
+            </article>
+
+            <article class="feature reveal">
+                <div class="feature__icon"><i class="fa-solid fa-database"></i></div>
+                <h3>Data-safe</h3>
+                <p>User data migrates without disrupting people already on the app.</p>
+            </article>
+
+            <article class="feature reveal">
+                <div class="feature__icon"><i class="fa-solid fa-file-lines"></i></div>
+                <h3>Documented handover</h3>
+                <p>You get documentation, not just a working build and a shrug.</p>
+            </article>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+
+<section class="section">
+    <div class="container">
+
+        <div class="section-head reveal">
+            <span class="badge">FAQ</span>
+            <h2 class="h-lg">Before You Enquire</h2>
+        </div>
+
+        <div class="faq reveal">
+
+            <div class="faq__item">
+                <button class="faq__q" type="button">
+                    What if the previous developer is unreachable?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq__a">
+                    Common. The audit is designed to work from the codebase alone, without
+                    needing input from the original team.
+                </div>
+            </div>
+
+            <div class="faq__item">
+                <button class="faq__q" type="button">
+                    Do you always recommend a full rewrite?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq__a">
+                    No — many rescues just need stabilisation and targeted fixes, not a full
+                    rebuild. The audit tells us which one applies.
+                </div>
+            </div>
+
+            <div class="faq__item">
+                <button class="faq__q" type="button">
+                    How long does a migration take?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq__a">
+                    Depends on codebase size and complexity — the audit gives a realistic
+                    estimate before you commit to anything.
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= CTA ================= -->
+
+<section class="cta">
+    <div class="container cta__inner">
+        <h2>Inherited A Codebase Nobody Wants To Touch?</h2>
+        <p>Tell us what you know about it. We'll tell you what an honest audit would find.</p>
+        <div class="cta__btns">
+            <a class="btn btn--light" href="contact.html">Book a Strategy Call</a>
+            <a class="btn btn--ghost-light" href="portfolio.html">See Our Work</a>
+        </div>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+    <div class="container">
+
+        <div class="footer__grid">
+
+            <div class="footer__about">
+                <img class="footer__logo" src="logo-white.svg" alt="Shabihub">
+                <p>
+                    Shabihub is an AI and IT company helping organisations accelerate digital
+                    transformation through applied AI, custom software, ERP, cloud services,
+                    mobile apps and digital marketing.
+                </p>
+                <div class="socials">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h4>Services</h4>
+                <div class="footer__links">
+                    <a href="services.html#ai">AI Solutions</a>
+                    <a href="services.html#web">Web Development</a>
+                    <a href="services.html#app">App Development</a>
+                    <a href="services.html#erp">ERP Solutions</a>
+                    <a href="services.html#marketing">Digital Marketing</a>
+                    <a href="services.html#software">Software Development</a>
+                </div>
+            </div>
+
+            <div>
+                <h4>Company</h4>
+                <div class="footer__links">
+                    <a href="about.html">About Us</a>
+                    <a href="portfolio.html">Portfolio</a>
+                    <a href="blogs.html">Blogs</a>
+                    <a href="services.html#pricing">Pricing</a>
+                    <a href="contact.html">Contact Us</a>
+                    <a href="about.html#team">Our Team</a>
+                </div>
+            </div>
+
+            <div>
+                <h4>Contact</h4>
+                <ul class="footer__contact">
+                    <li><i class="fa-solid fa-envelope"></i> <a href="mailto:contact@shabihub.com">contact@shabihub.com</a></li>
+                    <li><i class="fa-solid fa-phone"></i> <a href="tel:+919985500713">+91 99855 00713</a></li>
+                    <li><i class="fa-solid fa-phone"></i> <a href="tel:+918328175206">+91 83281 75206</a></li>
+                    <li><i class="fa-solid fa-phone"></i> <a href="tel:+919886979796">+91 98869 79796</a></li>
+                    <li><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/919985500713">WhatsApp us</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="offices">
+            <div class="office"><b>Hyderabad</b><span>Hitec City, Madhapur,<br>Telangana, India</span></div>
+            <div class="office"><b>Bengaluru</b><span>Outer Ring Road,<br>Karnataka, India</span></div>
+            <div class="office"><b>Riyadh</b><span>Olaya District,<br>Saudi Arabia</span></div>
+            <div class="office"><b>Jeddah</b><span>Al Andalus District,<br>Saudi Arabia</span></div>
+            <div class="office"><b>Dubai</b><span>Business Bay,<br>United Arab Emirates</span></div>
+        </div>
+
+        <div class="footer__bottom">
+            <p>© <span data-year>2026</span> Shabihub. All rights reserved.</p>
+            <nav>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Sitemap</a>
+            </nav>
+        </div>
+
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
